@@ -1,0 +1,74 @@
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 16px;
+  margin: 8px;
+}
+
+.container {
+  max-width: 400px;
+  padding: 0;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 0 12px 0;
+}
+
+.form-group {
+  margin-bottom: 8px;
+}
+
+label {
+  display: inline-block;
+  width: 100px;
+}
+
+input {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  padding: 2px 4px;
+  border: 1px solid #767676;
+  border-radius: 0;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+button {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  padding: 2px 8px;
+  margin-top: 6px;
+  background-color: #efefef;
+  color: #000000;
+  border: 1px solid #767676;
+  border-radius: 0;
+  cursor: default;
+}
+
+button:hover {
+  background-color: #e5e5e5;
+}
+
+/* Color-coded BMI results */
+.result {
+  margin-top: 12px;
+  padding: 6px 10px;
+  border: 1px solid #000000;
+  display: inline-block;
+}
+
+.underweight { background-color: #add8e6; color: #000000; }
+.normal      { background-color: #90ee90; color: #000000; }
+.overweight  { background-color: #ffff99; color: #000000; }
+.obese       { background-color: #f08080; color: #000000; }
+.error       { background-color: #f08080; color: #000000; }
+
+.back-link {
+  display: block;
+  margin-top: 10px;
+  color: #0000ee;
+  text-decoration: underline;
+}
